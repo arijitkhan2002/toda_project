@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital System</title>
+</head>
+
+<body style="margin:0;font-family:Arial;background:#ecf0f1;">
+
+<!-- HEADER -->
+<div style="background:#2c3e50;color:white;padding:15px;display:flex;justify-content:space-between;">
+    <h2>🏥 Hospital System</h2>
+
+    <div>
+        <a href="/dashboard" style="color:white;margin:10px;text-decoration:none;">Dashboard</a>
+        <a href="/doctor" style="color:white;margin:10px;text-decoration:none;">Doctor</a>
+        <a href="/patient" style="color:white;margin:10px;text-decoration:none;">Patient</a>
+        <a href="/login" style="color:#f1c40f;margin:10px;text-decoration:none;">Login</a>
+    </div>
+</div>
+
+<div style="padding:20px;min-height:80vh;">
+    {% block content %}{% endblock %}
+</div>
+
+<!-- FOOTER -->
+<div style="background:#2c3e50;color:white;text-align:center;padding:10px;">
+    © 2026 Hospital System
+</div>
+
+</body>
+</html>
